@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/sonny-pakan-mahal-peternak-genteng-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T00:00:00+07:00</news:publication_date>
+      <news:title>Pakan Mahal Mencekik Peternak, Sonny Desak Negara Hadir Lewat BUMN Khusus</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/bhs-desak-aparat-tindak-bom-ikan-pulau-tabuhan/</loc>
     <news:news>
       <news:publication>
@@ -31,28 +42,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T18:52:00+07:00</news:publication_date>
       <news:title>Kandang dan Rumah Warga di Boyolangu Giri Dilalap Api Jumat Malam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/basarnas-apel-kesiapsiagaan-hidrometeorologi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T08:00:00+07:00</news:publication_date>
-      <news:title>Siaga Hadapi Musim Hujan, Basarnas Banyuwangi Gelar Apel Kesiapsiagaan dan Teken Renkon Kecelakaan Kapal-Penerbangan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/porkab-ii-anggar-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T00:00:00+07:00</news:publication_date>
-      <news:title>74 Atlet dari 10 Sekolah dan Klub Berlaga di Kejuaraan Anggar Porkab II Banyuwangi</news:title>
     </news:news>
   </url>
 </urlset>

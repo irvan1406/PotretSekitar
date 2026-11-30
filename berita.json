@@ -1,7 +1,25 @@
 {
- "terakhirUpdate": "2026-11-30T18:40:00+07:00",
+ "terakhirUpdate": "2026-11-30T20:57:00+07:00",
  "iklan": [],
  "berita": [
+  {
+   "id": "gempa-m29-selatan-banyuwangi-2026",
+   "judul": "Gempa Magnitudo 2,9 Guncang Perairan Selatan Banyuwangi, Tidak Berpotensi Tsunami",
+   "ringkasan": "Gempa bumi magnitudo 2,9 mengguncang perairan selatan Banyuwangi pada Senin siang, 30 November 2026, pukul 15.01 WIB. Pusat gempa berada di laut, sekitar 96 kilometer selatan Banyuwangi, dan tidak berpotensi tsunami.",
+   "kategori": "Peristiwa",
+   "tanggal": "2026-11-30T15:01:00+07:00",
+   "gambar": "img-berita/gempa-m29-selatan-banyuwangi-2026.jpg",
+   "gambar_keterangan": "Ilustrasi rekaman seismogram gempa bumi. (Ilustrasi)",
+   "unggulan": false,
+   "terbit": true,
+   "isi": [
+    "BANYUWANGI - Gempa bumi berkekuatan magnitudo 2,9 mengguncang perairan selatan Banyuwangi pada Senin siang, 30 November 2026. Guncangan tercatat pukul 15.01 WIB dan berpusat di laut, sekitar 96 kilometer di selatan Banyuwangi.",
+    "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mencatat pusat gempa berada pada koordinat 9,29 Lintang Selatan dan 114,03 Bujur Timur, dengan kedalaman 27,4 kilometer. Lokasi itu berada di perairan selatan Pulau Jawa, di selatan wilayah Banyuwangi dan Bali.",
+    "Data awal yang beredar sempat mencatat magnitudo gempa sebesar 2,7 dengan kedalaman 33 kilometer. Daftar resmi BMKG kemudian memutakhirkan angka itu menjadi magnitudo 2,9, dengan kedalaman yang juga diperbarui menjadi 27,4 kilometer. BMKG sendiri mengingatkan bahwa parameter gempa pada menit-menit awal masih dapat berubah seiring masuknya data tambahan dari jaringan pemantauan.",
+    "Gempa kecil ini tidak berpotensi tsunami. Hingga kabar ini disusun, belum ada laporan warga yang merasakan guncangan, dan tidak ada laporan kerusakan maupun korban akibat gempa tersebut.",
+    "Meski berkekuatan kecil dan berpusat jauh di laut, warga diimbau tetap tenang dan mengikuti informasi resmi dari BMKG. Informasi gempa yang beredar di media sosial perlu dicek ulang ke kanal resmi BMKG sebelum diteruskan, karena angka awal magnitudo dan lokasi gempa kerap berubah setelah dianalisis ulang."
+   ]
+  },
   {
    "id": "lomba-sholawat-majelis-taklim-2026",
    "judul": "Lomba Sholawat Majelis Taklim di Pendopo Blambangan Diikuti 300 Ibu dari 30 Kelompok",

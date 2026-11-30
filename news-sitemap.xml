@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/ka-sangkuriang-kalisetail-rogojampi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
+      <news:title>Mulai Hari Ini, KA Sangkuriang Berhenti di Stasiun Kalisetail dan Rogojampi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/gempa-m29-selatan-banyuwangi-2026/</loc>
     <news:news>
       <news:publication>
@@ -64,83 +75,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T07:00:00+07:00</news:publication_date>
       <news:title>Peringati Hari Pohon Sedunia, Perhutani Banyuwangi Barat Tanam Pohon di Tamansari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/namnada-festival-2026-pantai-boom-banyuwangi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>Raim Laode hingga Bernadya Siap Guncang Pantai Boom di Namnada Festival 2026, 8.000 Tiket Sudah Terjual</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/propemperda-banyuwangi-2027-18-raperda/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>DPRD Banyuwangi Tetapkan 18 Raperda dalam Propemperda 2027, RPIK Disahkan Tersendiri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/apbd-banyuwangi-2027-disepakati/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>DPRD dan Pemkab Banyuwangi Sepakati APBD 2027, PAD Naik 9,37 Persen Meski Transfer Pusat Turun Rp86 Miliar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/truk-tangki-solar-tabrak-pohon-sambirejo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>Diduga As Roda Patah, Truk Tangki Solar Tabrak Pohon di Sambirejo Bangorejo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/tanam-pohon-koramil-kalipuro-papring-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>Koramil Kalipuro dan Perhutani Tanam Ratusan Bibit Pohon di Hutan Papring Sumber Dilem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jalan-retak-gumitir-buka-tutup-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>Jalan Retak Sepanjang 40 Meter, Jalur Gumitir Jember–Banyuwangi Diberlakukan Buka Tutup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/operasi-bibir-sumbing-gratis-rsud-genteng-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:00+07:00</news:publication_date>
-      <news:title>19 Warga Jalani Operasi Bibir Sumbing Gratis di RSUD Genteng, Termuda Berusia 4 Bulan</news:title>
     </news:news>
   </url>
 </urlset>

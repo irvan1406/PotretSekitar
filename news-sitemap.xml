@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/bmkg-gelombang-tinggi-perairan-banyuwangi-1-4-desember-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:00:00+07:00</news:publication_date>
+      <news:title>BMKG Peringatkan Gelombang 1,25–2,5 Meter di Perairan Banyuwangi, Berlaku 1–4 Desember 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/enam-madrasah-banyuwangi-adiwiyata-2026/</loc>
     <news:news>
       <news:publication>

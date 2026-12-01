@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/enam-madrasah-banyuwangi-adiwiyata-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:00:00+07:00</news:publication_date>
+      <news:title>Enam Madrasah Banyuwangi Terima Penghargaan Adiwiyata Nasional dan Mandiri 2026 di Jakarta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/ka-sangkuriang-kalisetail-rogojampi-2026/</loc>
     <news:news>
       <news:publication>
@@ -86,28 +97,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T10:30:00+07:00</news:publication_date>
       <news:title>Dua Truk Bertabrakan di Selatan Pintu Masuk TNI AL Ketapang, Lalu Lintas Pantura Tersendat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/lomba-perahu-layar-hut-76-polairud-asmara-manyar-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T07:00:00+07:00</news:publication_date>
-      <news:title>Samsuri dari Bangsring Juara Lomba Perahu Layar HUT ke-76 Polairud di Pantai Asmara Manyar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/tanam-pohon-perhutani-barat-tamansari-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T07:00:00+07:00</news:publication_date>
-      <news:title>Peringati Hari Pohon Sedunia, Perhutani Banyuwangi Barat Tanam Pohon di Tamansari</news:title>
     </news:news>
   </url>
 </urlset>

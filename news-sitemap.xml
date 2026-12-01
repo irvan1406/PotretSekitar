@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/upacara-hkn-ke-62-hut-korpri-ke-55-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T07:30:00+07:00</news:publication_date>
+      <news:title>Bupati Ipuk Pimpin Upacara HKN ke-62 dan HUT ke-55 KORPRI, Kader Posyandu Terima Santunan Rp105 Juta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/bmkg-gelombang-tinggi-perairan-banyuwangi-1-4-desember-2026/</loc>
     <news:news>
       <news:publication>
@@ -97,17 +108,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T14:00:00+07:00</news:publication_date>
       <news:title>Pria Diduga Bawa Pisau Ancam Pedagang di Genteng, Berakhir Damai di Polsek</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/dua-truk-tabrakan-ketapang-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:30:00+07:00</news:publication_date>
-      <news:title>Dua Truk Bertabrakan di Selatan Pintu Masuk TNI AL Ketapang, Lalu Lintas Pantura Tersendat</news:title>
     </news:news>
   </url>
 </urlset>

@@ -56,6 +56,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/operasi-zebra-semeru-2026-hasil-1685-pelanggaran-tak-pakai-helm/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
+      <news:title>Tak Pakai Helm Mendominasi, 1.685 Pelanggar Terekam ETLE Selama Operasi Zebra Semeru 2026 di Banyuwangi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/hari-aids-sedunia-2026-banyuwangi-415-kasus-hiv/</loc>
     <news:news>
       <news:publication>
@@ -97,17 +108,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
       <news:title>Mulai Hari Ini, KA Sangkuriang Berhenti di Stasiun Kalisetail dan Rogojampi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gempa-m29-selatan-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:01:00+07:00</news:publication_date>
-      <news:title>Gempa Magnitudo 2,9 Guncang Perairan Selatan Banyuwangi, Tidak Berpotensi Tsunami</news:title>
     </news:news>
   </url>
 </urlset>

@@ -56,6 +56,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/toyota-agya-terbakar-srono-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:38:00+07:00</news:publication_date>
+      <news:title>Toyota Agya Terbakar Saat Melaju di Srono, Pemilik Selamat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/patroli-gabungan-kalibaru-manis-2026/</loc>
     <news:news>
       <news:publication>
@@ -97,61 +108,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T07:00:00+07:00</news:publication_date>
       <news:title>Enam Madrasah Banyuwangi Terima Penghargaan Adiwiyata Nasional dan Mandiri 2026 di Jakarta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/operasi-zebra-semeru-2026-hasil-1685-pelanggaran-tak-pakai-helm/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
-      <news:title>Tak Pakai Helm Mendominasi, 1.685 Pelanggar Terekam ETLE Selama Operasi Zebra Semeru 2026 di Banyuwangi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/hari-aids-sedunia-2026-banyuwangi-415-kasus-hiv/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
-      <news:title>415 Kasus HIV Ditemukan di Banyuwangi Sepanjang 2026, Dinkes Perkuat Deteksi Dini dan Pengobatan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jalan-poros-selatan-kampunganyar-rusak-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
-      <news:title>Jalan Poros Selatan Kampunganyar Rusak, Kades: Sudah Lapor Camat dan PU, Belum Juga Diperbaiki</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jembatan-garuda-songgon-tahap-viii-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
-      <news:title>Babinsa dan Warga Terus Genjot Pembangunan Jembatan Garuda di Songgon, Penghubung Dua Dusun</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/ka-sangkuriang-kalisetail-rogojampi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:00+07:00</news:publication_date>
-      <news:title>Mulai Hari Ini, KA Sangkuriang Berhenti di Stasiun Kalisetail dan Rogojampi</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,7 +1,40 @@
 {
- "terakhirUpdate": "2026-12-03T17:15:00+07:00",
+ "terakhirUpdate": "2026-12-03T21:43:00+07:00",
  "iklan": [],
  "berita": [
+  {
+   "id": "laka-tiga-kendaraan-kalipuro",
+   "judul": "Tiga Kendaraan Bertabrakan di Jalan Raya Situbondo Kalipuro, Pengendara Motor Luka-luka",
+   "ringkasan": "Kecelakaan melibatkan truk Isuzu merah, truk kontainer pink bernomor polisi DK 8427 HL, dan sepeda motor di Jalan Raya Situbondo, kawasan Watu Dodol, Kecamatan Kalipuro, Kamis malam (3/12/2026). Tidak ada korban jiwa, satu pengendara motor luka-luka dan ditolong warga di lokasi.",
+   "kategori": "Peristiwa",
+   "tanggal": "2026-12-03T00:00:00+07:00",
+   "gambar": "img-berita/laka-tiga-kendaraan-kalipuro.jpg",
+   "gambar_keterangan": "Truk Isuzu merah dan sepeda motor yang terlibat kecelakaan di Jalan Raya Situbondo, kawasan Watu Dodol, Kecamatan Kalipuro, Kamis malam (3/12/2026). Foto: Lintas Banyuwangi Media",
+   "unggulan": false,
+   "terbit": true,
+   "galeri": [
+    {
+     "gambar": "img-berita/laka-tiga-kendaraan-kalipuro-2.jpg",
+     "keterangan": "Truk kontainer berwarna pink yang terlibat dalam kecelakaan, tampak berhenti di badan jalan dengan bagian depan ringsek. Foto: Lintas Banyuwangi Media"
+    },
+    {
+     "gambar": "img-berita/laka-tiga-kendaraan-kalipuro-3.jpg",
+     "keterangan": "Bagian belakang truk kontainer pink bernomor polisi DK 8427 HL yang terlibat kecelakaan. Foto: Lintas Banyuwangi Media"
+    },
+    {
+     "gambar": "img-berita/laka-tiga-kendaraan-kalipuro-4.jpg",
+     "keterangan": "Sebuah truk tangki berhenti di dekat lokasi kecelakaan, sementara warga berkerumun di sekitar jalan yang tampak basah. Foto: Lintas Banyuwangi Media"
+    }
+   ],
+   "isi": [
+    "BANYUWANGI - Tiga kendaraan terlibat kecelakaan di Jalan Raya Situbondo, kawasan Watu Dodol, Kecamatan Kalipuro, Kamis malam, 3 Desember 2026. Tidak ada korban jiwa dalam peristiwa ini, namun satu pengendara sepeda motor mengalami luka-luka dan ditolong warga di lokasi kejadian.",
+    "Kendaraan yang terlibat adalah sebuah truk Isuzu berwarna merah, sebuah truk kontainer berwarna pink bernomor polisi DK 8427 HL, dan sebuah sepeda motor. Ketiga kendaraan itu berhenti di badan jalan dalam kondisi rusak, dengan serpihan berserakan di aspal yang tampak basah.",
+    "Berdasarkan keterangan warga yang terekam dalam video di lokasi, kecelakaan diduga bermula saat sepeda motor yang tengah menyalip tiba-tiba mati mesin. Pengendara kehilangan kendali hingga tabrakan dengan dua truk yang melintas di jalur itu tak terhindarkan.",
+    "Usai kejadian, pengendara sepeda motor terlihat duduk di pinggir jalan dan ditolong warga yang berkerumun di lokasi. Arus lalu lintas di Jalan Raya Situbondo sempat melambat karena kendaraan yang melintas harus bergantian melewati lokasi kecelakaan, sementara sebuah truk tangki terlihat berhenti di dekat lokasi.",
+    "Sejumlah warga berkerumun di lokasi kejadian, sementara kendaraan yang melintas melaju pelan melewati lokasi. Hingga video kecelakaan itu beredar luas di media sosial pada Kamis malam, kendaraan-kendaraan yang terlibat masih berada di lokasi dan proses evakuasi masih berlangsung.",
+    "Hingga berita ini diterbitkan, belum ada keterangan resmi dari pihak kepolisian mengenai penyebab pasti kecelakaan, identitas para pengendara, maupun kondisi korban luka. Pengguna jalan yang melintas di jalur Situbondo-Banyuwangi pada malam hari diimbau meningkatkan kewaspadaan, terutama saat menyalip kendaraan lain."
+   ]
+  },
   {
    "id": "tiga-anak-bobol-sekolah-singotrunan",
    "judul": "Diduga Bobol Sekolah di Singotrunan, Tiga Anak di Bawah Umur Ditangani Secara Humanis",

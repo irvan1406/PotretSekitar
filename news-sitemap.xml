@@ -12,6 +12,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/laka-tiga-kendaraan-kalipuro/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T00:00:00+07:00</news:publication_date>
+      <news:title>Tiga Kendaraan Bertabrakan di Jalan Raya Situbondo Kalipuro, Pengendara Motor Luka-luka</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/dprd-desak-pengawasan-limbah-kalimati-muncar/</loc>
     <news:news>
       <news:publication>
@@ -86,17 +97,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T00:00:00+07:00</news:publication_date>
       <news:title>Bebas Bersyarat Belum Habis, Residivis Curanmor Klatak Kembali Beraksi dan Diciduk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/toyota-agya-terbakar-srono-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T18:38:00+07:00</news:publication_date>
-      <news:title>Toyota Agya Terbakar Saat Melaju di Srono, Pemilik Selamat</news:title>
     </news:news>
   </url>
 </urlset>

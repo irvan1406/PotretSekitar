@@ -34,6 +34,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/banyuwangi-empat-penghargaan-jatim-digital-award-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:00:00+07:00</news:publication_date>
+      <news:title>Banyuwangi Borong Empat Penghargaan di Ajang Jatim Digital Awards 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/pppk-paruh-waktu-guru-banyuwangi-penuh-waktu-2027/</loc>
     <news:news>
       <news:publication>
@@ -42,50 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T07:30:00+07:00</news:publication_date>
       <news:title>1.577 Guru PPPK Paruh Waktu di Banyuwangi Menuju Status Penuh Waktu, Berlaku Mulai Januari 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/ular-kobra-jumbo-curah-pecak-purwoharjo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:00:00+07:00</news:publication_date>
-      <news:title>Kobra Jumbo Sembunyi di Sela Dinding Rumah Warga Purwoharjo, Damkar Berhasil Evakuasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/laka-tiga-kendaraan-kalipuro/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:00:00+07:00</news:publication_date>
-      <news:title>Tiga Kendaraan Bertabrakan di Jalan Raya Situbondo Kalipuro, Pengendara Motor Luka-luka</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/dprd-desak-pengawasan-limbah-kalimati-muncar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:00:00+07:00</news:publication_date>
-      <news:title>Warga Adukan Limbah Industri ke DPRD, Sungai Kalimati Muncar Dikeruk Awal Desember</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/hari-disabilitas-internasional-2026-banyuwangi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:00:00+07:00</news:publication_date>
-      <news:title>Banyuwangi Peringati Hari Disabilitas Internasional 2026 dengan Pawai, Festival Kita Bisa, dan Pameran UMKM Difabel</news:title>
     </news:news>
   </url>
 </urlset>

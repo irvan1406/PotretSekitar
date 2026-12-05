@@ -12,6 +12,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/pkb-banyuwangi-buka-posko-pengaduan-warga-di-papua/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T00:00:00+07:00</news:publication_date>
+      <news:title>PKB Banyuwangi Buka Posko Pengaduan bagi Warga yang Punya Keluarga di Papua</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/banyuwangi-muscle-beach-2026-pantai-boom/</loc>
     <news:news>
       <news:publication>
@@ -53,61 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T07:00:00+07:00</news:publication_date>
       <news:title>Babinsa Sempu Kawal Penanaman Serentak 'Menanam Sepenuh Hati' di Lereng Raung</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/desa-tamansari-raih-desa-berseri-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+07:00</news:publication_date>
-      <news:title>Desa Tamansari Licin Raih Penghargaan Desa Berseri 2026 Tingkat Jawa Timur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/pansus-iii-dprd-finalisasi-perubahan-perda-pdrd-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+07:00</news:publication_date>
-      <news:title>Pajak Homestay dan Rumah Kos di Banyuwangi Turun Jadi 5 Persen, Pansus III DPRD Rampungkan Perubahan Perda PDRD</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/ketua-dprd-desak-mitigasi-sistemik-ketapang/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+07:00</news:publication_date>
-      <news:title>Antrean Ketapang Rawan Meluber, Ketua DPRD Banyuwangi Desak Mitigasi Sistemik dan Optimalisasi Buffer Zone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/bandara-tanam-1000-cemara-laut-patoman/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+07:00</news:publication_date>
-      <news:title>Bandara Banyuwangi Tanam 1.000 Cemara Laut di Pantai Patoman, Gandeng Nelayan Cegah Abrasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gempa-vulkanik-raung-meningkat-status-waspada-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+07:00</news:publication_date>
-      <news:title>Gempa Vulkanik Dalam Gunung Raung Meningkat Sejak Oktober, Status Tetap Waspada</news:title>
     </news:news>
   </url>
 </urlset>

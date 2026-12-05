@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/bocah-11-tahun-diduga-dianiaya-ayah-kandung-genteng-wetan/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T00:00:00+07:00</news:publication_date>
+      <news:title>Bocah 11 Tahun di Genteng Wetan Diduga Dianiaya Ayah Kandung, Lebam di Sekujur Tubuh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/penanaman-menanam-sepenuh-hati-sempu-lereng-raung/</loc>
     <news:news>
       <news:publication>
@@ -42,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:00:00+07:00</news:publication_date>
       <news:title>Banyuwangi Borong Empat Penghargaan di Ajang Jatim Digital Awards 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/pppk-paruh-waktu-guru-banyuwangi-penuh-waktu-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:30:00+07:00</news:publication_date>
-      <news:title>1.577 Guru PPPK Paruh Waktu di Banyuwangi Menuju Status Penuh Waktu, Berlaku Mulai Januari 2027</news:title>
     </news:news>
   </url>
 </urlset>

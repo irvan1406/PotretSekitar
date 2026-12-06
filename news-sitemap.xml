@@ -12,6 +12,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/empat-pemuda-tersesat-air-terjun-lider-songgon-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T00:00:00+07:00</news:publication_date>
+      <news:title>Empat Pemuda Tersesat di Air Terjun Lider Songgon, Ditemukan Selamat Usai Hubungi 110</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/pkb-banyuwangi-buka-posko-pengaduan-warga-di-papua/</loc>
     <news:news>
       <news:publication>
@@ -42,28 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T00:00:00+07:00</news:publication_date>
       <news:title>155 Relawan SIBAT se-Banyuwangi Ditempa di Taman Suruh, Siaga Hadapi Ancaman Bencana Musim Hujan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/kecelakaan-innova-vario-rogojampi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:15:00+07:00</news:publication_date>
-      <news:title>Hendak Menyalip Innova, Pengendara Vario Tewas Terlindas di Rogojampi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/penanaman-menanam-sepenuh-hati-sempu-lereng-raung/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:00:00+07:00</news:publication_date>
-      <news:title>Babinsa Sempu Kawal Penanaman Serentak 'Menanam Sepenuh Hati' di Lereng Raung</news:title>
     </news:news>
   </url>
 </urlset>

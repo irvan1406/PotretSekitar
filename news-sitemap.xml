@@ -1,25 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://potretsekitar.my.id/baca/festival-kita-bisa-2026-pemkab/</loc>
+    <loc>https://potretsekitar.my.id/baca/groundbreaking-gedung-kampus-mojo-fikkia-unair/</loc>
     <news:news>
       <news:publication>
         <news:name>Potret Sekitar</news:name>
         <news:language>id</news:language>
       </news:publication>
-      <news:publication_date>2026-12-06T00:00:00+07:00</news:publication_date>
-      <news:title>Festival Kita Bisa 2026 di Halaman Kantor Pemkab, Pelajar Disabilitas Unjuk Bakat dan Layanan Publik Dibuka</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jembatan-garuda-songgon-hari-ke-12-40-persen-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T07:00:00+07:00</news:publication_date>
-      <news:title>Hari ke-12, Pembangunan Jembatan Garuda di Songgon Tembus 40 Persen</news:title>
+      <news:publication_date>2026-12-07T00:00:00+07:00</news:publication_date>
+      <news:title>UNAIR Mulai Bangun Gedung Kampus Mojo FIKKIA di Banyuwangi, Rp48,5 Miliar Ditarget Rampung Sembilan Bulan</news:title>
     </news:news>
   </url>
 </urlset>

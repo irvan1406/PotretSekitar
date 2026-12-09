@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/truk-es-batu-terguling-mangir-rogojampi/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:45:00+07:00</news:publication_date>
+      <news:title>Truk Pengangkut Es Batu Terguling di Mangir Rogojampi, Muatan Tumpah Menutupi Jalan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/bantuan-pangan-634-keluarga-miskin-ekstrem-banyuwangi/</loc>
     <news:news>
       <news:publication>
@@ -64,50 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T07:00:00+07:00</news:publication_date>
       <news:title>Hari ke-14, Pembangunan Jembatan Garuda di Songgon Tembus 45 Persen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/polda-jatim-13-buffer-zone-ketapang-nataru/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00+07:00</news:publication_date>
-      <news:title>Polda Jatim Siapkan 13 Buffer Zone Cegah Kemacetan Nataru di Pelabuhan Ketapang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/sengketa-tanah-warisan-dasri-don-yunus-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00+07:00</news:publication_date>
-      <news:title>Puluhan Banner Larangan Dipasang di Tanah Warisan Desa Dasri, Don Yunus: Ini Pengumuman, Bukan Eksekusi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/polisi-tegaskan-farel-prayoga-bukan-terlapor/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00+07:00</news:publication_date>
-      <news:title>Polisi Tegaskan Farel Prayoga Bukan Terlapor, Dua Laporan Orang Tuanya Ditujukan ke Manajer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/banyuwangi-dua-penghargaan-pendidikan-jatim-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00+07:00</news:publication_date>
-      <news:title>Banyuwangi Raih Dua Penghargaan Pendidikan Tingkat Jawa Timur</news:title>
     </news:news>
   </url>
 </urlset>

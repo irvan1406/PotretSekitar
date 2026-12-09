@@ -3,6 +3,36 @@
  "iklan": [],
  "berita": [
   {
+   "id": "kebakaran-pasar-karangsari-sempu",
+   "judul": "Kebakaran Melanda Kawasan Pasar Karangsari Sempu, Pom Mini dan Bangunan di Sekitarnya Terbakar",
+   "ringkasan": "Kebakaran melanda kawasan Pasar Karangsari, Desa Karangsari, Kecamatan Sempu, pada Rabu pagi, 9 Desember 2026. Api membakar bangunan di kawasan pasar, termasuk sebuah pom mini, dan berhasil dipadamkan petugas Damkarmat tanpa korban jiwa.",
+   "kategori": "Peristiwa",
+   "tanggal": "2026-12-09T00:00:00+07:00",
+   "gambar": "img-berita/kebakaran-pom-mini-pasar-karangsari-sempu.jpg",
+   "gambar_keterangan": "Kobaran api melahap bangunan di kawasan Pasar Karangsari, Desa Karangsari, Kecamatan Sempu, Rabu (9/12/2026), sementara mobil pemadam kebakaran dan petugas Damkarmat tiba di lokasi. (Tangkapan layar video warga di lokasi kejadian)",
+   "unggulan": false,
+   "terbit": true,
+   "galeri": [
+    {
+     "gambar": "img-berita/kebakaran-pom-mini-pasar-karangsari-sempu-2.jpg",
+     "keterangan": "Api membumbung dari bangunan yang terbakar di kawasan Pasar Karangsari, Sempu, Rabu (9/12/2026). (Tangkapan layar video warga di lokasi kejadian)"
+    },
+    {
+     "gambar": "img-berita/kebakaran-pom-mini-pasar-karangsari-sempu-3.jpg",
+     "keterangan": "Petugas pemadam kebakaran menyemprotkan air ke bangunan yang terbakar di Pasar Karangsari, Sempu, sementara asap mulai menipis, Rabu (9/12/2026). (Tangkapan layar video warga di lokasi kejadian)"
+    }
+   ],
+   "isi": [
+    "BANYUWANGI - Kebakaran melanda kawasan Pasar Karangsari, Desa Karangsari, Kecamatan Sempu, Kabupaten Banyuwangi, pada Rabu pagi, 9 Desember 2026. Api membakar bangunan di kawasan pasar, termasuk sebuah pom mini, dan asap hitam tebal membumbung tinggi hingga terlihat dari kejauhan.",
+    "Kabar kebakaran ini mulai beredar di media sosial sekitar pukul 10.41 WIB. Sejumlah video yang direkam warga di lokasi memperlihatkan kobaran api melahap bagian depan sebuah bangunan di pinggir jalan kawasan pasar, sementara gumpalan asap hitam pekat menjulang ke langit. Warga tampak berkerumun di tepi jalan sambil merekam kejadian dengan telepon genggam.",
+    "Tidak lama setelah api membesar, petugas Dinas Pemadam Kebakaran dan Penyelamatan (Damkarmat) Kabupaten Banyuwangi tiba di lokasi dengan mobil pemadam. Petugas langsung menggelar selang dan menyemprotkan air ke arah bangunan yang terbakar, dibantu warga yang berada di sekitar lokasi.",
+    "Api sempat merambat ke bangunan di sekitarnya dan membuat atap seng salah satu bangunan runtuh. Petugas terus melakukan penyemprotan hingga kobaran api berangsur mengecil dan asap mulai menipis. Hingga api padam, petugas masih melakukan pembasahan untuk memastikan tidak ada lagi titik api yang menyala.",
+    "Dugaan sementara, kebakaran dipicu percikan api di sekitar pom mini di kawasan pasar tersebut. Penyebab pasti kebakaran masih menunggu keterangan resmi dari pihak terkait.",
+    "Hingga kabar ini ditulis, tidak ada laporan korban jiwa dalam peristiwa tersebut. Identitas pemilik bangunan serta taksiran kerugian materiil akibat kebakaran ini belum diketahui.",
+    "Peristiwa ini menjadi pengingat bagi warga dan pemilik usaha di sekitar kawasan pasar untuk selalu waspada terhadap sumber api, terutama di sekitar tempat penyimpanan bahan bakar. Warga yang melihat kebakaran diminta segera menghubungi petugas pemadam kebakaran agar penanganan bisa dilakukan secepat mungkin."
+   ]
+  },
+  {
    "id": "polda-jatim-13-buffer-zone-ketapang-nataru",
    "judul": "Polda Jatim Siapkan 13 Buffer Zone Cegah Kemacetan Nataru di Pelabuhan Ketapang",
    "ringkasan": "Polda Jawa Timur menyiapkan 13 titik buffer zone dari Banyuwangi hingga Probolinggo untuk mengurai antrean kendaraan menuju Pelabuhan Ketapang selama libur Natal 2026 dan Tahun Baru 2027.",

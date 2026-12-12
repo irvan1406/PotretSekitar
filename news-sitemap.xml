@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/longsor-proyek-plengsengan-gumitir-ambrol-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00+07:00</news:publication_date>
+      <news:title>Belum Selesai Dibangun, Area Proyek Plengsengan Jalur Gumitir Ambrol Lagi Sabtu Pagi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/banjir-genangan-kota-banyuwangi-jumat-sore-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,50 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T07:00:00+07:00</news:publication_date>
       <news:title>Hari ke-17, Pembangunan Jembatan Garuda di Songgon Tembus 61 Persen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/truk-es-batu-terguling-mangir-rogojampi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:45:00+07:00</news:publication_date>
-      <news:title>Truk Pengangkut Es Batu Terguling di Mangir Rogojampi, Muatan Tumpah Menutupi Jalan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/rsud-blambangan-raih-predikat-wbbm-kemenpan-rb-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00+07:00</news:publication_date>
-      <news:title>RSUD Blambangan Raih Predikat Menuju WBBM dari KemenPAN-RB, Layanan Satu Pintu hingga Antar Obat Jadi Andalan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/lkknu-banyuwangi-tiga-agenda-2027-isbat-nikah/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00+07:00</news:publication_date>
-      <news:title>LKKNU Banyuwangi Siapkan Tiga Agenda 2027: Isbat Nikah Terpadu, Perlindungan Anak, dan Fasilitator Antinarkoba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/truk-tangki-tabrak-tiang-provider-yosomulyo-gambiran/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00+07:00</news:publication_date>
-      <news:title>Truk Tangki Tabrak Tiang Provider di Yosomulyo Gambiran, Kabin Ringsek dan As Roda Patah</news:title>
     </news:news>
   </url>
 </urlset>

@@ -12,6 +12,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/guru-paud-cluring-penyintas-wamena-dijenguk-bupati-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00+07:00</news:publication_date>
+      <news:title>Tiga Kali Gagal Terbang dari Wamena, Guru PAUD Asal Cluring Akhirnya Pulang dan Dijenguk Bupati</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/gumitir-kembali-bisa-dilewati-buka-tutup-2026/</loc>
     <news:news>
       <news:publication>
@@ -53,17 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T07:00:00+07:00</news:publication_date>
       <news:title>Belum Selesai Dibangun, Area Proyek Plengsengan Jalur Gumitir Ambrol Lagi Sabtu Pagi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/banjir-genangan-kota-banyuwangi-jumat-sore-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:51:00+07:00</news:publication_date>
-      <news:title>Hujan Deras Jumat Sore, Sejumlah Jalan Kota Banyuwangi Tergenang hingga Air Masuk Rumah di Karangrejo</news:title>
     </news:news>
   </url>
 </urlset>

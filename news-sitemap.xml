@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/wartawan-hariyono-leaks-meninggal-rsnu-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00+07:00</news:publication_date>
+      <news:title>Sempat Pulang Usai Kecelakaan di Mangir, Wartawan Hariyono Alias Leaks Meninggal di RSNU Minggu Dini Hari</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/gumitir-kembali-bisa-dilewati-buka-tutup-2026/</loc>
     <news:news>
       <news:publication>
@@ -53,39 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T17:51:00+07:00</news:publication_date>
       <news:title>Hujan Deras Jumat Sore, Sejumlah Jalan Kota Banyuwangi Tergenang hingga Air Masuk Rumah di Karangrejo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/banyuwangi-ipp-tertinggi-kabupaten-2026-pelayanan-prima/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:30:00+07:00</news:publication_date>
-      <news:title>Pelayanan Publik Banyuwangi Tertinggi se-Indonesia untuk Kabupaten, Raih Indeks 4,89 dan Predikat Pelayanan Prima</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/antrean-7-km-jalur-ketapang-jumat-pagi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:01:00+07:00</news:publication_date>
-      <news:title>Antrean 7 Kilometer Mengular ke Ketapang Jumat Pagi, Dishub: Jangan Saling Mendahului</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jembatan-garuda-songgon-hari-ke-17-61-persen-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:00:00+07:00</news:publication_date>
-      <news:title>Hari ke-17, Pembangunan Jembatan Garuda di Songgon Tembus 61 Persen</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/jembatan-tapansari-sraten-kembali-ambrol-senin-malam-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T22:57:00+07:00</news:publication_date>
+      <news:title>Belum Dibangun Permanen Sejak Ambrol April Lalu, Jembatan Tapansari Sraten Kembali Ambrol Senin Malam</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/luberan-plampangrejo-dua-dusun-tembok-kandang-jebol-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,28 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T04:00:00+07:00</news:publication_date>
       <news:title>Sempat Pulang Usai Kecelakaan di Mangir, Wartawan Hariyono Alias Leaks Meninggal di RSNU Minggu Dini Hari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/fun-walk-6000-guru-banyuwangi-anti-perundungan-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T00:00:00+07:00</news:publication_date>
-      <news:title>6.000 Guru Turun ke Jalan di Taman Blambangan, Kampanyekan Sekolah Bebas Perundungan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/guru-paud-cluring-penyintas-wamena-dijenguk-bupati-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T00:00:00+07:00</news:publication_date>
-      <news:title>Tiga Kali Gagal Terbang dari Wamena, Guru PAUD Asal Cluring Akhirnya Pulang dan Dijenguk Bupati</news:title>
     </news:news>
   </url>
 </urlset>

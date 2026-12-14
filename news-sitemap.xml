@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/arus-ketapang-terkunci-watu-dodol-senin-pagi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T01:00:00+07:00</news:publication_date>
+      <news:title>Sejak Dini Hari Terkunci di Watu Dodol, Arus Menuju Pelabuhan Ketapang Tak Bergerak Senin Pagi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/wartawan-hariyono-leaks-meninggal-rsnu-banyuwangi-2026/</loc>
     <news:news>
       <news:publication>
@@ -64,17 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T10:15:00+07:00</news:publication_date>
       <news:title>Jalur Gumitir Belum Bisa Dilalui Sabtu Siang, Truk Muatan Berat Ambles di Titik Proyek Bore Pile</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/longsor-proyek-plengsengan-gumitir-ambrol-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00+07:00</news:publication_date>
-      <news:title>Belum Selesai Dibangun, Area Proyek Plengsengan Jalur Gumitir Ambrol Lagi Sabtu Pagi</news:title>
     </news:news>
   </url>
 </urlset>

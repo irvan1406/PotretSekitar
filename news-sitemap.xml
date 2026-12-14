@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/hujan-deras-banyuwangi-selatan-plampangrejo-jajag-purwoharjo-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:00:00+07:00</news:publication_date>
+      <news:title>Hujan Deras Senin Sore, Air Sungai Meluap ke Permukiman Plampangrejo dan Jalanan Jajag-Purwoharjo Tergenang</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/arus-ketapang-terkunci-watu-dodol-senin-pagi-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,39 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T00:00:00+07:00</news:publication_date>
       <news:title>Tiga Kali Gagal Terbang dari Wamena, Guru PAUD Asal Cluring Akhirnya Pulang dan Dijenguk Bupati</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-kembali-bisa-dilewati-buka-tutup-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:34:00+07:00</news:publication_date>
-      <news:title>Sempat Lumpuh Total, Jalur Gumitir Kembali Bisa Dilewati dengan Sistem Buka Tutup Sabtu Sore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/petik-laut-mandar-kampung-mandar-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:04:00+07:00</news:publication_date>
-      <news:title>Perahu Hias Penuhi Plengsengan, Warga Kampung Mandar Gelar Petik Laut Sabtu Ini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-belum-bisa-dilalui-truk-muatan-berat-ambles-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:15:00+07:00</news:publication_date>
-      <news:title>Jalur Gumitir Belum Bisa Dilalui Sabtu Siang, Truk Muatan Berat Ambles di Titik Proyek Bore Pile</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/guguran-tanah-proyek-plengsengan-gumitir-selasa-pagi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:35:00+07:00</news:publication_date>
+      <news:title>Tanah di Proyek Plengsengan Gumitir Kembali Gugur Selasa Pagi, Angkutan Berat Diminta Menghindar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/jembatan-tapansari-sraten-kembali-ambrol-senin-malam-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T01:00:00+07:00</news:publication_date>
       <news:title>Sejak Dini Hari Terkunci di Watu Dodol, Arus Menuju Pelabuhan Ketapang Tak Bergerak Senin Pagi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/wartawan-hariyono-leaks-meninggal-rsnu-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T04:00:00+07:00</news:publication_date>
-      <news:title>Sempat Pulang Usai Kecelakaan di Mangir, Wartawan Hariyono Alias Leaks Meninggal di RSNU Minggu Dini Hari</news:title>
     </news:news>
   </url>
 </urlset>

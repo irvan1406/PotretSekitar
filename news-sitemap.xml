@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/polisi-turun-lokasi-perundungan-remaja-kalipuro-gelar-perkara-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:50:00+07:00</news:publication_date>
+      <news:title>Video Viral Remaja Dihajar di Kalipuro, Polisi Turun ke Lokasi dan Siapkan Gelar Perkara</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/gumitir-dibuka-kembali-buka-tutup-rabu-sore-2026/</loc>
     <news:news>
       <news:publication>
@@ -108,28 +119,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T22:57:00+07:00</news:publication_date>
       <news:title>Belum Dibangun Permanen Sejak Ambrol April Lalu, Jembatan Tapansari Sraten Kembali Ambrol Senin Malam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/luberan-plampangrejo-dua-dusun-tembok-kandang-jebol-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+07:00</news:publication_date>
-      <news:title>Luberan Air di Plampangrejo Meluas ke Dua Dusun, Tembok Kandang Ayam Jebol dan Air Surut Menjelang Magrib</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/hujan-deras-banyuwangi-selatan-plampangrejo-jajag-purwoharjo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:00:00+07:00</news:publication_date>
-      <news:title>Hujan Deras Senin Sore, Air Sungai Meluap ke Permukiman Plampangrejo dan Jalanan Jajag-Purwoharjo Tergenang</news:title>
     </news:news>
   </url>
 </urlset>

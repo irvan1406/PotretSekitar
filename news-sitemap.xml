@@ -12,6 +12,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/upacara-harjaba-255-ziarah-makam-bupati-terdahulu-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T07:00:00+07:00</news:publication_date>
+      <news:title>Busana Adat Penuhi Halaman Pemkab, Upacara Harjaba ke-255 Dilanjutkan Ziarah ke Makam Bupati Terdahulu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/tanjung-wangi-celukan-bawang-dibuka-tengah-malam-truk-gratis-2026/</loc>
     <news:news>
       <news:publication>
@@ -64,17 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T19:50:00+07:00</news:publication_date>
       <news:title>Video Viral Remaja Dihajar di Kalipuro, Polisi Turun ke Lokasi dan Siapkan Gelar Perkara</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-dibuka-kembali-buka-tutup-rabu-sore-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:33:00+07:00</news:publication_date>
-      <news:title>Pengecoran Tuntas, Jalur Gumitir Rabu Sore Dibuka Kembali dengan Sistem Buka-Tutup</news:title>
     </news:news>
   </url>
 </urlset>

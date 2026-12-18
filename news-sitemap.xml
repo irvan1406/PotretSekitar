@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/dandim-0825-tinjau-jembatan-tapansari-yonzipur-v-survei-bailey-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:30:00+07:00</news:publication_date>
+      <news:title>Jembatan Tapansari Roboh Dua Kali, Dandim 0825 Turun Langsung dan Yonzipur V Disiapkan Survei Pemulihan Akses</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/tanjung-wangi-celukan-bawang-dibuka-tengah-malam-truk-gratis-2026/</loc>
     <news:news>
       <news:publication>
@@ -64,50 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T15:33:00+07:00</news:publication_date>
       <news:title>Pengecoran Tuntas, Jalur Gumitir Rabu Sore Dibuka Kembali dengan Sistem Buka-Tutup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-dibuka-sementara-istirahat-ditutup-total-kembali-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:55:00+07:00</news:publication_date>
-      <news:title>Sempat Dibuka Bergantian Saat Istirahat Pekerja, Jalur Gumitir Rabu Siang Kembali Ditutup Total</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/penutupan-total-gumitir-bergeser-pengecoran-enam-molen-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:00:00+07:00</news:publication_date>
-      <news:title>Penutupan Total Gumitir Bergeser dari Jadwal, Pengecoran Enam Molen Berlangsung Pukul 10.00-12.00</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/mou-uimsya-rmi-nu-jmsi-blokagung-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:00:00+07:00</news:publication_date>
-      <news:title>Kampus, Pesantren, dan Media Siber Bersatu di Blokagung, UIMSYA dan RMI NU Teken MoU dengan JMSI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/ratusan-satlinmas-banyuwangi-apel-akbar-sidoarjo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:00:00+07:00</news:publication_date>
-      <news:title>Dipimpin Bupati Ipuk, Ratusan Satlinmas Banyuwangi Ikut Apel Akbar se-Jatim di Sidoarjo</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/upacara-hari-bela-negara-78-kodim-0825-lanal-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:00:00+07:00</news:publication_date>
+      <news:title>Dua Matra Satu Lapangan, Kodim 0825 dan Lanal Banyuwangi Peringati Hari Bela Negara ke-78</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/eksekusi-pengosongan-rumah-wringinputih-muncar-2026/</loc>
     <news:news>
       <news:publication>
@@ -75,17 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
       <news:title>Tengah Malam Ini Jalur Tanjung Wangi-Celukan Bawang Dibuka, Truk Sedang Menyeberang Gratis hingga 30 Desember</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/ancak-agung-harjaba-255-jalan-ahmad-yani-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:00:00+07:00</news:publication_date>
-      <news:title>Ribuan Ancak Tersaji di Jalan Ahmad Yani, Warga Banyuwangi Duduk Bersama Sambut Harjaba ke-255</news:title>
     </news:news>
   </url>
 </urlset>

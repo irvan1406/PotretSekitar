@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/truk-kontainer-terguling-gumitir-barat-cafe-gumitir-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:00:00+07:00</news:publication_date>
+      <news:title>Truk Kontainer Terguling di Barat Cafe Gumitir Minggu Siang, Arus Jember-Banyuwangi Buka-Tutup</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/sopir-truk-blokade-pelabuhan-ketapang-tiket-logistik-2026/</loc>
     <news:news>
       <news:publication>
@@ -53,72 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T07:00:00+07:00</news:publication_date>
       <news:title>Siswa Sekolah Rakyat Muncar Meninggal Terseret Arus, Mensos Bentuk Tim Investigasi Dipimpin Wamensos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/siswa-sekolah-rakyat-tenggelam-sungai-blambangan-muncar-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T13:00:00+07:00</news:publication_date>
-      <news:title>Keluar Lewat Celah Pagar Belakang Sekolah, Siswa Sekolah Rakyat 10 Tahun Tenggelam di Sungai Blambangan Muncar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/bocah-terseret-arus-curah-sidodadi-wongsorejo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:30:00+07:00</news:publication_date>
-      <news:title>Pamit Bermain Siang Hari, Bocah Bajulmati Ditemukan Meninggal Terseret Arus Curah Sidodadi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/peresmian-masjid-baabussalam-kantor-bupati-banyuwangi-harjaba-255-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:00:00+07:00</news:publication_date>
-      <news:title>Diresmikan Bertepatan Harjaba ke-255, Masjid Baabussalam Kantor Bupati Banyuwangi Kembali Dibuka untuk Salat Jumat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/dandim-0825-tinjau-jembatan-tapansari-yonzipur-v-survei-bailey-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:30:00+07:00</news:publication_date>
-      <news:title>Jembatan Tapansari Roboh Dua Kali, Dandim 0825 Turun Langsung dan Yonzipur V Disiapkan Survei Pemulihan Akses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/upacara-harjaba-255-ziarah-makam-bupati-terdahulu-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T07:00:00+07:00</news:publication_date>
-      <news:title>Busana Adat Penuhi Halaman Pemkab, Upacara Harjaba ke-255 Dilanjutkan Ziarah ke Makam Bupati Terdahulu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/tanjung-wangi-celukan-bawang-dibuka-tengah-malam-truk-gratis-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-      <news:title>Tengah Malam Ini Jalur Tanjung Wangi-Celukan Bawang Dibuka, Truk Sedang Menyeberang Gratis hingga 30 Desember</news:title>
     </news:news>
   </url>
 </urlset>

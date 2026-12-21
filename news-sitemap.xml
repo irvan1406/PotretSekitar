@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-tujuh-jam-senin-pengecoran-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:00:00+07:00</news:publication_date>
+      <news:title>Hari Ini Gumitir Ditutup Tujuh Jam, Pengendara Jember-Banyuwangi Diminta Atur Waktu Perjalanan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://potretsekitar.my.id/baca/penyekatan-truk-wongsorejo-skb-nataru-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T02:00:00+07:00</news:publication_date>
+      <news:title>Siaga 24 Jam di Wongsorejo, Truk Sumbu Tiga ke Atas Disekat sebelum Masuk Banyuwangi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://potretsekitar.my.id/baca/pagelaran-seni-ujung-timur-jawa-penutup-harjaba-255-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:00:00+07:00</news:publication_date>
+      <news:title>Ribuan Warga Padati Taman Blambangan, Pagelaran Seni Ujung Timur Jawa Tutup Harjaba ke-255</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/blokade-sopir-truk-ketapang-berakhir-minggu-siang-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,50 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T16:45:00+07:00</news:publication_date>
       <news:title>Tiket Logistik Tak Kunjung Terbit Sejak Pagi, Sopir Truk Blokade Pintu Pelabuhan Ketapang Sabtu Sore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jembatan-garuda-songgon-hari-ke-23-80-persen-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:00:00+07:00</news:publication_date>
-      <news:title>Hari ke-23, Pembangunan Jembatan Garuda di Songgon Tembus 80 Persen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/upacara-hari-bela-negara-78-kodim-0825-lanal-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:00:00+07:00</news:publication_date>
-      <news:title>Dua Matra Satu Lapangan, Kodim 0825 dan Lanal Banyuwangi Peringati Hari Bela Negara ke-78</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/eksekusi-pengosongan-rumah-wringinputih-muncar-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:00:00+07:00</news:publication_date>
-      <news:title>Dikawal Puluhan Personel TNI-Polri, Eksekusi Pengosongan Rumah di Wringinputih Muncar Selesai Siang Ini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/mensos-bentuk-tim-investigasi-siswa-sekolah-rakyat-muncar-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:00:00+07:00</news:publication_date>
-      <news:title>Siswa Sekolah Rakyat Muncar Meninggal Terseret Arus, Mensos Bentuk Tim Investigasi Dipimpin Wamensos</news:title>
     </news:news>
   </url>
 </urlset>

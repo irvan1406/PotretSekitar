@@ -45,6 +45,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/galian-c-watukebo-bareskrim-lima-ekskavator-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T11:00:00+07:00</news:publication_date>
+      <news:title>Bareskrim Tertibkan Tambang Galian C di Watukebo, Lima Ekskavator Diamankan dan Pemilik Diperiksa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/pendaki-cedera-gunung-raung-kalibaru-2026/</loc>
     <news:news>
       <news:publication>
@@ -97,28 +108,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T19:00:00+07:00</news:publication_date>
       <news:title>Ribuan Warga Padati Taman Blambangan, Pagelaran Seni Ujung Timur Jawa Tutup Harjaba ke-255</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/blokade-sopir-truk-ketapang-berakhir-minggu-siang-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:30:00+07:00</news:publication_date>
-      <news:title>Ditutup Sejak 10.15, Blokade Sopir Truk di Ketapang Berakhir Minggu Siang Usai Dialog</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/truk-kontainer-terguling-gumitir-barat-cafe-gumitir-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:00:00+07:00</news:publication_date>
-      <news:title>Truk Kontainer Terguling di Barat Cafe Gumitir Minggu Siang, Arus Jember-Banyuwangi Buka-Tutup</news:title>
     </news:news>
   </url>
 </urlset>

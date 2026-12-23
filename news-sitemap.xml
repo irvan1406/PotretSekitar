@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-kembali-rabu-sore-pengecoran-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:09:00+07:00</news:publication_date>
+      <news:title>Gumitir Ditutup Kembali Rabu Sore untuk Pengecoran, Pengendara Diimbau Lewat Bondowoso-Situbondo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-lagi-selasa-sore-pengecoran-lanjutan-2026/</loc>
     <news:news>
       <news:publication>
@@ -75,39 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T15:00:00+07:00</news:publication_date>
       <news:title>Bailey 18 Meter Dipasang di Tapansari, Pangdam dan Wabup Tinjau Langsung Senin Siang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/galian-c-watukebo-bareskrim-lima-ekskavator-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:00:00+07:00</news:publication_date>
-      <news:title>Bareskrim Tertibkan Tambang Galian C di Watukebo, Lima Ekskavator Diamankan dan Pemilik Diperiksa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/pendaki-cedera-gunung-raung-kalibaru-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:10:00+07:00</news:publication_date>
-      <news:title>Kelelahan lalu Tergelincir menuju Puncak Raung, Pendaki 29 Tahun Cedera Kaki dan Dievakuasi Tim SAR</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-tujuh-jam-senin-pengecoran-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:00:00+07:00</news:publication_date>
-      <news:title>Hari Ini Gumitir Ditutup Tujuh Jam, Pengendara Jember-Banyuwangi Diminta Atur Waktu Perjalanan</news:title>
     </news:news>
   </url>
 </urlset>

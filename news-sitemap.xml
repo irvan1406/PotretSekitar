@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/kecelakaan-dua-truk-boks-motor-bangsring-wongsorejo-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:30:00+07:00</news:publication_date>
+      <news:title>Dua Truk Boks dan Motor Keluarga Bertabrakan di Bangsring, Empat Orang Dievakuasi, Anak Selamat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-kembali-rabu-sore-pengecoran-2026/</loc>
     <news:news>
       <news:publication>
@@ -75,17 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:18:00+07:00</news:publication_date>
       <news:title>Oleng ke Jalur Lawan di Tulungrejo Glenmore, Truk Tabrak Fuso hingga Sopir 21 Tahun Patah Tulang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/bailey-18-meter-tapansari-pangdam-wabup-tinjau-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:00:00+07:00</news:publication_date>
-      <news:title>Bailey 18 Meter Dipasang di Tapansari, Pangdam dan Wabup Tinjau Langsung Senin Siang</news:title>
     </news:news>
   </url>
 </urlset>

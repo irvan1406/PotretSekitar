@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/bupati-ipuk-forkopimda-tinjau-misa-natal-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:00:00+07:00</news:publication_date>
+      <news:title>Malam Natal, Bupati Ipuk dan Forkopimda Tinjau Misa di Maria Ratu Damai dan GPIB Immanuel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/mayat-laki-laki-sungai-lebosan-sukorejo-bangorejo-2026/</loc>
     <news:news>
       <news:publication>
@@ -64,28 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T11:09:00+07:00</news:publication_date>
       <news:title>Tiga Hari Ditandu Turun dari Raung, Pendaki Jakarta Akhirnya Tiba di Pos dan Dibawa ke RSUD Genteng</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-lagi-selasa-sore-pengecoran-lanjutan-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:15:00+07:00</news:publication_date>
-      <news:title>Baru Dibuka Senin Malam, Gumitir Ditutup Lagi Selasa Sore hingga Rabu Dini Hari, Antrean Truk Mengular</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/pj-kades-pesanggaran-wetan-tri-agus-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-      <news:title>Tri Agus S. Resmi Dilantik Jadi Pj Kepala Desa Pesanggaran Wetan</news:title>
     </news:news>
   </url>
 </urlset>

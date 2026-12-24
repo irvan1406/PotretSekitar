@@ -66,4 +66,15 @@
       <news:title>Baru Dibuka Senin Malam, Gumitir Ditutup Lagi Selasa Sore hingga Rabu Dini Hari, Antrean Truk Mengular</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://potretsekitar.my.id/baca/pj-kades-pesanggaran-wetan-tri-agus-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
+      <news:title>Tri Agus S. Resmi Dilantik Jadi Pj Kepala Desa Pesanggaran Wetan</news:title>
+    </news:news>
+  </url>
 </urlset>

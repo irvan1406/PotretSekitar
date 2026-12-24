@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/jalur-pendakian-raung-kalibaru-dibuka-kembali-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+      <news:title>Evakuasi Pendaki Tuntas, Jalur Pendakian Gunung Raung via Kalibaru Dibuka Kembali Kamis Ini</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/kecelakaan-dua-truk-boks-motor-bangsring-wongsorejo-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,61 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T00:15:00+07:00</news:publication_date>
       <news:title>Baru Dibuka Senin Malam, Gumitir Ditutup Lagi Selasa Sore hingga Rabu Dini Hari, Antrean Truk Mengular</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/perempuan-56-tahun-meninggal-kolam-wisata-osing-kemiren-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:07:00+07:00</news:publication_date>
-      <news:title>Datang sebelum Wisata Buka, Perempuan 56 Tahun Ditemukan Meninggal di Kolam Wisata Osing Kemiren</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/tim-sar-tembus-camp-9-raung-evakuasi-pendaki-jakarta-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T00:00:00+07:00</news:publication_date>
-      <news:title>Tembus Camp 9 Raung, Tim SAR Gabungan Tandu Turun Pendaki Jakarta yang Cedera Kaki</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-dibuka-kembali-senin-malam-pengecoran-tuntas-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T22:00:00+07:00</news:publication_date>
-      <news:title>Pengecoran Tuntas, Jalur Gumitir Dibuka Kembali Senin Malam Pukul 22.00 dengan Sistem Buka-Tutup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-masih-ditutup-senin-malam-pengecoran-molor-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T18:30:00+07:00</news:publication_date>
-      <news:title>Lewat Jadwal Pukul 17.00, Gumitir Senin Malam Masih Ditutup karena Pengecoran Molor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/kecelakaan-dua-truk-tulungrejo-glenmore-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:18:00+07:00</news:publication_date>
-      <news:title>Oleng ke Jalur Lawan di Tulungrejo Glenmore, Truk Tabrak Fuso hingga Sopir 21 Tahun Patah Tulang</news:title>
     </news:news>
   </url>
 </urlset>

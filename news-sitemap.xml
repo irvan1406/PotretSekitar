@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/mensos-takziah-keluarga-siswa-sekolah-rakyat-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+      <news:title>Takziah ke Rumah Duka di Sempu, Mensos Nonaktifkan Sementara 13 Tenaga Pendidik Sekolah Rakyat Banyuwangi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/bupati-ipuk-forkopimda-tinjau-misa-natal-banyuwangi-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,39 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
       <news:title>Evakuasi Pendaki Tuntas, Jalur Pendakian Gunung Raung via Kalibaru Dibuka Kembali Kamis Ini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/kecelakaan-dua-truk-boks-motor-bangsring-wongsorejo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:30:00+07:00</news:publication_date>
-      <news:title>Dua Truk Boks dan Motor Keluarga Bertabrakan di Bangsring, Empat Orang Dievakuasi, Anak Selamat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-kembali-rabu-sore-pengecoran-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:09:00+07:00</news:publication_date>
-      <news:title>Gumitir Ditutup Kembali Rabu Sore untuk Pengecoran, Pengendara Diimbau Lewat Bondowoso-Situbondo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/evakuasi-pendaki-raung-tuntas-tiba-pos-rsud-genteng-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:09:00+07:00</news:publication_date>
-      <news:title>Tiga Hari Ditandu Turun dari Raung, Pendaki Jakarta Akhirnya Tiba di Pos dan Dibawa ke RSUD Genteng</news:title>
     </news:news>
   </url>
 </urlset>

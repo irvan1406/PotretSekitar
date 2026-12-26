@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/puncak-haul-masyayikh-blokagung-2026-110-ribu-jemaah/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:30:00+07:00</news:publication_date>
+      <news:title>Puncak Haul Masyayikh Blokagung Digelar Sabtu Pagi, Panitia Perkirakan Lebih dari 110 Ribu Jemaah Datang</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/kecelakaan-sumberayu-muncar-pemotor-tewas-terlindas-truk/</loc>
     <news:news>
       <news:publication>
@@ -42,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T11:30:00+07:00</news:publication_date>
       <news:title>Mayat Laki-Laki Tanpa Identitas Ditemukan di Bantaran Sungai Lebosan Sukorejo, Bangorejo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/kapolri-menhub-menko-pmk-tinjau-ketapang-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T09:00:00+07:00</news:publication_date>
-      <news:title>H-1 Natal, Kapolri Bersama Menhub dan Menko PMK Tinjau Pelabuhan Ketapang</news:title>
     </news:news>
   </url>
 </urlset>

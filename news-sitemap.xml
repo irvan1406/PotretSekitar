@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/hujan-deras-jalan-wahid-hasyim-genteng-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:00:00+07:00</news:publication_date>
+      <news:title>Hujan Deras Berangin dan Berpetir Sabtu Siang, Air Meluber Menutup Jalan Wahid Hasyim Genteng, Pengendara Melambat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/puncak-haul-masyayikh-blokagung-2026-110-ribu-jemaah/</loc>
     <news:news>
       <news:publication>
@@ -42,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T19:00:00+07:00</news:publication_date>
       <news:title>Malam Natal, Bupati Ipuk dan Forkopimda Tinjau Misa di Maria Ratu Damai dan GPIB Immanuel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/mayat-laki-laki-sungai-lebosan-sukorejo-bangorejo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:30:00+07:00</news:publication_date>
-      <news:title>Mayat Laki-Laki Tanpa Identitas Ditemukan di Bantaran Sungai Lebosan Sukorejo, Bangorejo</news:title>
     </news:news>
   </url>
 </urlset>

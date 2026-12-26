@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/kecelakaan-sumberayu-muncar-pemotor-tewas-terlindas-truk/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:15:00+07:00</news:publication_date>
+      <news:title>Nyalip dari Kiri di Jalan Raya Sumberayu Muncar, Pemotor Asal Kalipait Tewas Terlindas Truk, Anak yang Dibonceng Luka</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/mensos-takziah-keluarga-siswa-sekolah-rakyat-banyuwangi-2026/</loc>
     <news:news>
       <news:publication>
@@ -42,17 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T09:00:00+07:00</news:publication_date>
       <news:title>H-1 Natal, Kapolri Bersama Menhub dan Menko PMK Tinjau Pelabuhan Ketapang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jalur-pendakian-raung-kalibaru-dibuka-kembali-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-      <news:title>Evakuasi Pendaki Tuntas, Jalur Pendakian Gunung Raung via Kalibaru Dibuka Kembali Kamis Ini</news:title>
     </news:news>
   </url>
 </urlset>

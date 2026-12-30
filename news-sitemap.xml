@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/jalur-alternatif-tanjung-wangi-celukan-bawang-berakhir-1676-truk-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:00:00+07:00</news:publication_date>
+      <news:title>Jalur Alternatif Tanjung Wangi-Celukan Bawang Berakhir Hari Ini, 1.676 Truk Sudah Menyeberang, Arus Barang Kembali ke Ketapang</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://potretsekitar.my.id/baca/gelombang-tinggi-pulau-merah-banyuwangi-tahun-baru-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
+      <news:title>Tahun Baruan di Pulau Merah Waspada Gelombang 2,5-3 Meter, Masa Paling Rawan Mulai Dini Hari Ini</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/mayat-tanpa-identitas-klatak-kalipuro-2026/</loc>
     <news:news>
       <news:publication>
@@ -75,28 +97,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T11:00:00+07:00</news:publication_date>
       <news:title>Hari Ini Gumitir Ditutup Total Enam Jam untuk Pengaspalan, Pengendara Jember-Banyuwangi Diminta Lewat Bondowoso-Situbondo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/aksi-aliansi-rakyat-banyuwangi-bersatu-gerbang-tambang-tumpang-pitu-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:00:00+07:00</news:publication_date>
-      <news:title>Gerbang Tambang Tumpang Pitu Didatangi Massa, Aliansi Rakyat Banyuwangi Bersatu Tuntut Tambang Disegel hingga Nasionalisasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/takziah-lisplang-roboh-kembiritan-genteng-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:35:00+07:00</news:publication_date>
-      <news:title>Takziah Berujung Duka di Kembiritan Genteng, Lima Warga Tertimpa Lisplang Roboh, Satu Meninggal</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/gempa-m46-situbondo-terasa-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:05:47+07:00</news:publication_date>
+      <news:title>Gempa Magnitudo 4,6 di Laut Timur Laut Situbondo, Getarannya Terasa sampai Banyuwangi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/jalur-alternatif-tanjung-wangi-celukan-bawang-berakhir-1676-truk-2026/</loc>
     <news:news>
       <news:publication>
@@ -86,17 +97,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
       <news:title>Jaga Hutan dari Pembalakan Liar, 14 Personel Polresta Banyuwangi Diganjar Penghargaan Perhutani</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-ditutup-total-enam-jam-pengaspalan-senin-28-desember-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:00:00+07:00</news:publication_date>
-      <news:title>Hari Ini Gumitir Ditutup Total Enam Jam untuk Pengaspalan, Pengendara Jember-Banyuwangi Diminta Lewat Bondowoso-Situbondo</news:title>
     </news:news>
   </url>
 </urlset>

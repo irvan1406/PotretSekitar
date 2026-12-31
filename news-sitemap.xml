@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/apel-476-personel-malam-tahun-baru-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:00:00+07:00</news:publication_date>
+      <news:title>Diguyur Hujan Sore Hari, 476 Personel Gabungan Apel di Mapolresta Banyuwangi sebelum Kawal Malam Tahun Baru</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/ka-mutiara-timur-berhenti-luar-biasa-gempa-banyuwangi-2026/</loc>
     <news:news>
       <news:publication>
@@ -20,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T09:16:57+07:00</news:publication_date>
       <news:title>Gempa Magnitudo 6,4 di Laut Selatan Jawa Timur Terasa sampai Banyuwangi, Tidak Berpotensi Tsunami</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://potretsekitar.my.id/baca/113-personel-polresta-banyuwangi-naik-pangkat-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
+      <news:title>Menjelang Pergantian Tahun, 113 Personel Polresta Banyuwangi Naik Pangkat, Terbanyak Aipda menjadi Aiptu</news:title>
     </news:news>
   </url>
   <url>

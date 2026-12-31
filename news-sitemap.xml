@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/gempa-m68-laut-selatan-jatim-terasa-banyuwangi-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:16:57+07:00</news:publication_date>
+      <news:title>Gempa Magnitudo 6,8 di Laut Selatan Jawa Timur Terasa sampai Banyuwangi, Tidak Berpotensi Tsunami</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/banjir-pertigaan-lowi-sumberagung-pesanggaran-2026/</loc>
     <news:news>
       <news:publication>
@@ -64,72 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
       <news:title>Tahun Baruan di Pulau Merah Waspada Gelombang 2,5-3 Meter, Masa Paling Rawan Mulai Dini Hari Ini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/mayat-tanpa-identitas-klatak-kalipuro-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:00:00+07:00</news:publication_date>
-      <news:title>Cari Rumput di Kebun Klatak Kalipuro, Warga Temukan Mayat Tanpa Identitas, Diperkirakan Meninggal Empat Hari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gumitir-dua-arah-pengaspalan-tuntas-pohon-tumbang-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T06:35:00+07:00</news:publication_date>
-      <news:title>Pengaspalan Tuntas, Jalur Gumitir Kembali Dilalui Dua Arah Selasa Pagi di Tengah Evakuasi Pohon Tumbang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/rilis-akhir-tahun-polresta-banyuwangi-2026-gangguan-kamtibmas-turun/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-      <news:title>Gangguan Kamtibmas Banyuwangi Turun 6,6 Persen Sepanjang 2026, Kecelakaan Lalu Lintas Justru Naik</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/wisatawan-libur-natal-banyuwangi-136-ribu-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-      <news:title>Libur Natal, 136.583 Wisatawan Serbu Banyuwangi, Hotel Penuh hingga Awal Januari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/penghargaan-personel-berprestasi-polresta-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-      <news:title>Ungkap Curanmor Kurang dari 24 Jam hingga Senpi Rakitan, Kapolresta Banyuwangi Ganjar Penghargaan Personel Berprestasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/penghargaan-perhutani-polresta-banyuwangi-illegal-logging-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-      <news:title>Jaga Hutan dari Pembalakan Liar, 14 Personel Polresta Banyuwangi Diganjar Penghargaan Perhutani</news:title>
     </news:news>
   </url>
 </urlset>

@@ -34,6 +34,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/pelajar-singojuruh-tenggelam-embung-tirto-bayu-songgon-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:30:00+07:00</news:publication_date>
+      <news:title>Liburan Akhir Tahun Berujung Duka, Pelajar 17 Tahun asal Singojuruh Tenggelam di Embung Tirto Bayu Songgon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/113-personel-polresta-banyuwangi-naik-pangkat-2027/</loc>
     <news:news>
       <news:publication>
@@ -75,39 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T11:00:00+07:00</news:publication_date>
       <news:title>Jalur Alternatif Tanjung Wangi-Celukan Bawang Berakhir Hari Ini, 1.676 Truk Sudah Menyeberang, Arus Barang Kembali ke Ketapang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/bea-cukai-banyuwangi-sita-rokok-arak-ilegal-ketapang-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-      <news:title>Sebulan Lebih Mengintai Jalur Ketapang, Petugas Gabungan Sita 1.016.000 Rokok Ilegal dan 2.144 Liter Arak Bali</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/rumah-aman-gempa-pmi-bajulmati-bimorejo-wongsorejo-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-      <news:title>Dua Rumah Lansia di Wongsorejo Diperkuat Jadi Rumah Aman Gempa, Diresmikan Wabup Mujiono</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gelombang-tinggi-pulau-merah-banyuwangi-tahun-baru-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-      <news:title>Tahun Baruan di Pulau Merah Waspada Gelombang 2,5-3 Meter, Masa Paling Rawan Mulai Dini Hari Ini</news:title>
     </news:news>
   </url>
 </urlset>

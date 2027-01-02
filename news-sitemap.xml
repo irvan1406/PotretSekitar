@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://potretsekitar.my.id/baca/jasa-foto-de-djawatan-dibina-koordinator-minta-maaf-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T17:41:00+07:00</news:publication_date>
+      <news:title>Keluhan Jasa Foto De Djawatan Berujung Pembinaan, Koordinator Minta Maaf dan Janji Kirim Semua File</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://potretsekitar.my.id/baca/macan-tutul-lemas-luka-kepala-pantai-pancur-alas-purwo-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:40:00+07:00</news:publication_date>
+      <news:title>Macan Tutul Lemas Berluka Kepala Ditemukan di Dekat Kantin Pantai Pancur, Jalur Wisata Alas Purwo Ditutup Sementara</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/ka-logawa-gangguan-lokomotif-rogojampi-singojuruh-2027/</loc>
     <news:news>
       <news:publication>
@@ -31,17 +53,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T00:00:00+07:00</news:publication_date>
       <news:title>UMK Banyuwangi 2027 Naik Jadi Rp3.223.793 per Bulan, Berlaku Sejak 1 Januari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/apel-476-personel-malam-tahun-baru-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:00:00+07:00</news:publication_date>
-      <news:title>Diguyur Hujan Sore Hari, 476 Personel Gabungan Apel di Mapolresta Banyuwangi sebelum Kawal Malam Tahun Baru</news:title>
     </news:news>
   </url>
 </urlset>

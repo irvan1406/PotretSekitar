@@ -23,6 +23,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://potretsekitar.my.id/baca/umk-banyuwangi-2027-rp3223793-berlaku-1-januari/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Potret Sekitar</news:name>
+        <news:language>id</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:00:00+07:00</news:publication_date>
+      <news:title>UMK Banyuwangi 2027 Naik Jadi Rp3.223.793 per Bulan, Berlaku Sejak 1 Januari</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://potretsekitar.my.id/baca/apel-476-personel-malam-tahun-baru-banyuwangi-2026/</loc>
     <news:news>
       <news:publication>
@@ -31,83 +42,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T16:00:00+07:00</news:publication_date>
       <news:title>Diguyur Hujan Sore Hari, 476 Personel Gabungan Apel di Mapolresta Banyuwangi sebelum Kawal Malam Tahun Baru</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/ka-mutiara-timur-berhenti-luar-biasa-gempa-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:33:00+07:00</news:publication_date>
-      <news:title>Baru Berangkat dari Ketapang, KA Mutiara Timur Berhenti Luar Biasa Imbas Gempa, Jalur Banyuwangi Dinyatakan Aman 16 Menit Kemudian</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gempa-m68-laut-selatan-jatim-terasa-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:16:57+07:00</news:publication_date>
-      <news:title>Gempa Magnitudo 6,4 di Laut Selatan Jawa Timur Terasa sampai Banyuwangi, Tidak Berpotensi Tsunami</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/pelajar-singojuruh-tenggelam-embung-tirto-bayu-songgon-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:30:00+07:00</news:publication_date>
-      <news:title>Liburan Akhir Tahun Berujung Duka, Pelajar 17 Tahun asal Singojuruh Tenggelam di Embung Tirto Bayu Songgon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/113-personel-polresta-banyuwangi-naik-pangkat-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
-      <news:title>Menjelang Pergantian Tahun, 113 Personel Polresta Banyuwangi Naik Pangkat, Terbanyak Aipda menjadi Aiptu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/banjir-pertigaan-lowi-sumberagung-pesanggaran-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T17:49:00+07:00</news:publication_date>
-      <news:title>Banjir Rendam Pertigaan Lowi Sumberagung Pesanggaran, Camat Turun Meninjau, Pengendara Terpaksa Menerobos Arus Cokelat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/gempa-m46-situbondo-terasa-banyuwangi-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:05:47+07:00</news:publication_date>
-      <news:title>Gempa Magnitudo 4,6 di Laut Timur Laut Situbondo, Getarannya Terasa sampai Banyuwangi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://potretsekitar.my.id/baca/jalur-alternatif-tanjung-wangi-celukan-bawang-berakhir-1676-truk-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Potret Sekitar</news:name>
-        <news:language>id</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T11:00:00+07:00</news:publication_date>
-      <news:title>Jalur Alternatif Tanjung Wangi-Celukan Bawang Berakhir Hari Ini, 1.676 Truk Sudah Menyeberang, Arus Barang Kembali ke Ketapang</news:title>
     </news:news>
   </url>
 </urlset>
